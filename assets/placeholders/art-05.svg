@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Sun Room placeholder artwork</title>
+  <desc id="desc">Abstract warm composition with layered gold and soft black arcs.</desc>
+  <rect width="1600" height="1000" fill="#fcf7ef"/>
+  <rect x="124" y="132" width="1352" height="736" fill="#f4d27d"/>
+  <rect x="224" y="218" width="580" height="564" fill="#fff7de"/>
+  <rect x="852" y="218" width="524" height="226" fill="#1b1b1b"/>
+  <rect x="852" y="492" width="524" height="290" fill="#f6b154"/>
+  <path d="M0 736C224 576 406 530 650 562C902 596 1112 482 1268 284C1360 168 1448 126 1600 112V1000H0Z" fill="#ffffff" opacity=".78"/>
+  <path d="M286 660C374 570 470 530 616 512" fill="none" stroke="#1b1b1b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M974 598C1088 536 1202 530 1312 616" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".8"/>
+</svg>

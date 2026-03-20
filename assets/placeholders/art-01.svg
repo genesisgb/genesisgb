@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Echo Bloom placeholder artwork</title>
+  <desc id="desc">Abstract coral shapes over a pale background.</desc>
+  <rect width="1600" height="1000" fill="#f6efe8"/>
+  <circle cx="360" cy="300" r="220" fill="#ff8f6b"/>
+  <circle cx="1260" cy="760" r="260" fill="#1a1a1a"/>
+  <path d="M240 760C430 540 590 490 860 520C1110 548 1240 430 1360 220L1360 1000L240 1000Z" fill="#f2c94c"/>
+  <path d="M0 134C180 48 382 66 510 174C602 252 690 286 852 304C1030 324 1190 268 1428 116L1600 0V412C1330 522 1100 578 852 564C618 552 420 430 250 428C152 426 68 448 0 488Z" fill="#ffffff" opacity=".88"/>
+  <path d="M234 150C344 106 462 120 554 180" fill="none" stroke="#1a1a1a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M1022 704C1144 666 1270 690 1388 814" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity=".72"/>
+</svg>

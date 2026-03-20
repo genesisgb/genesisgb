@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Soft Static placeholder artwork</title>
+  <desc id="desc">Abstract green composition with layered circles and a framed block.</desc>
+  <rect width="1600" height="1000" fill="#edf3ea"/>
+  <rect x="124" y="116" width="1352" height="768" rx="24" fill="#b8c4a8"/>
+  <rect x="208" y="188" width="1184" height="624" fill="#ffffff" opacity=".88"/>
+  <circle cx="476" cy="510" r="218" fill="#2f4737"/>
+  <circle cx="520" cy="472" r="124" fill="#b8c4a8"/>
+  <circle cx="1150" cy="330" r="130" fill="#e5a94a"/>
+  <circle cx="1180" cy="650" r="156" fill="#405f4c"/>
+  <path d="M780 160V840" stroke="#2f4737" stroke-width="10" stroke-dasharray="12 26" opacity=".48"/>
+  <path d="M980 208C1114 296 1180 420 1190 596" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".72"/>
+</svg>

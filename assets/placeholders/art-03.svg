@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Signal Thread placeholder artwork</title>
+  <desc id="desc">Abstract blue ribbons over a pale grid background.</desc>
+  <rect width="1600" height="1000" fill="#f5f7fb"/>
+  <g stroke="#d6dce8" stroke-width="2">
+    <path d="M0 160H1600"/>
+    <path d="M0 320H1600"/>
+    <path d="M0 480H1600"/>
+    <path d="M0 640H1600"/>
+    <path d="M0 800H1600"/>
+    <path d="M240 0V1000"/>
+    <path d="M560 0V1000"/>
+    <path d="M880 0V1000"/>
+    <path d="M1200 0V1000"/>
+  </g>
+  <path d="M86 650C236 540 356 474 520 462C670 450 792 490 932 438C1116 370 1238 180 1518 188V376C1274 364 1176 540 962 602C760 660 596 628 434 674C282 718 176 788 86 902Z" fill="#4d7cf2"/>
+  <path d="M180 196C340 332 450 372 670 364C874 356 1052 224 1268 236C1366 242 1452 278 1518 350V568C1424 506 1314 470 1204 474C970 482 796 624 588 636C416 646 248 560 180 480Z" fill="#0f1e44"/>
+  <circle cx="1276" cy="706" r="126" fill="#dfe8ff"/>
+  <circle cx="1276" cy="706" r="66" fill="#4d7cf2"/>
+</svg>

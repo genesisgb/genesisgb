@@ -7,48 +7,60 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     >
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-
-      html {
-        background: #ffffff;
-      }
-
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 1.5rem;
-        background: #ffffff;
-        color: #000000;
-        font-family: "Poppins", sans-serif;
-      }
-
-      main {
-        display: grid;
-        place-items: center;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2.5rem, 7vw, 5.5rem);
-        font-weight: 500;
-        line-height: 1;
-        text-align: center;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main>
-      <h1>Genesis Barrios</h1>
+    <main class="site-shell">
+      <header class="hero">
+        <p class="hero__eyebrow">Portfolio Artwork</p>
+        <h1 class="hero__title">Genesis Barrios</h1>
+        <p class="hero__copy">
+          A rotating gallery for featured pieces. Replace the placeholder
+          artwork files with finished portfolio images when ready.
+        </p>
+      </header>
+
+      <section
+        class="carousel"
+        aria-label="Featured artwork"
+        data-carousel
+        data-interval="4200"
+      >
+        <div class="carousel__viewport">
+          <div class="carousel__track" data-carousel-track></div>
+        </div>
+
+        <div class="carousel__footer">
+          <div class="carousel__status">
+            <span class="carousel__label">Featured Work</span>
+            <span class="carousel__count" data-carousel-count></span>
+          </div>
+
+          <div class="carousel__controls">
+            <button
+              class="carousel__button"
+              type="button"
+              aria-label="Show previous artwork"
+              data-carousel-prev
+            >
+              Prev
+            </button>
+            <button
+              class="carousel__button"
+              type="button"
+              aria-label="Show next artwork"
+              data-carousel-next
+            >
+              Next
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
