@@ -38,29 +38,29 @@ const artworks = [
 
 const placements = {
   "-2": {
-    xDesktop: -520,
-    xMobile: -260,
-    z: -240,
-    rotateY: 56,
-    scale: 0.8,
-    opacity: 0.2,
-    blur: 2,
+    xDesktop: -860,
+    xMobile: -380,
+    z: -220,
+    rotateY: 48,
+    scale: 0.76,
+    opacity: 0.48,
+    blur: 0,
     zIndex: 1
   },
   "-1": {
-    xDesktop: -300,
-    xMobile: -165,
-    z: -70,
+    xDesktop: -500,
+    xMobile: -230,
+    z: -30,
     rotateY: 45,
-    scale: 0.92,
-    opacity: 0.72,
+    scale: 0.88,
+    opacity: 0.82,
     blur: 0,
     zIndex: 3
   },
   "0": {
     xDesktop: 0,
     xMobile: 0,
-    z: 110,
+    z: 120,
     rotateY: 0,
     scale: 1,
     opacity: 1,
@@ -68,23 +68,23 @@ const placements = {
     zIndex: 5
   },
   "1": {
-    xDesktop: 300,
-    xMobile: 165,
-    z: -70,
+    xDesktop: 500,
+    xMobile: 230,
+    z: -30,
     rotateY: -45,
-    scale: 0.92,
-    opacity: 0.72,
+    scale: 0.88,
+    opacity: 0.82,
     blur: 0,
     zIndex: 3
   },
   "2": {
-    xDesktop: 520,
-    xMobile: 260,
-    z: -240,
-    rotateY: -56,
-    scale: 0.8,
-    opacity: 0.2,
-    blur: 2,
+    xDesktop: 860,
+    xMobile: 380,
+    z: -220,
+    rotateY: -48,
+    scale: 0.76,
+    opacity: 0.48,
+    blur: 0,
     zIndex: 1
   }
 };
@@ -93,9 +93,6 @@ const carousel = document.querySelector("[data-carousel]");
 
 if (carousel) {
   const track = carousel.querySelector("[data-carousel-track]");
-  const counter = carousel.querySelector("[data-carousel-count]");
-  const previousButton = carousel.querySelector("[data-carousel-prev]");
-  const nextButton = carousel.querySelector("[data-carousel-next]");
   const intervalMs = Number(carousel.dataset.interval || 4200);
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -129,13 +126,13 @@ if (carousel) {
     const direction = offset < 0 ? -1 : 1;
 
     return {
-      xDesktop: direction * 760,
-      xMobile: direction * 360,
-      z: -360,
-      rotateY: direction * -64,
-      scale: 0.74,
-      opacity: 0,
-      blur: 4,
+      xDesktop: direction * 980,
+      xMobile: direction * 340,
+      z: -280,
+      rotateY: direction * -40,
+      scale: 0.72,
+      opacity: 0.18,
+      blur: 0,
       zIndex: 0
     };
   }
@@ -145,11 +142,6 @@ if (carousel) {
       const card = document.createElement("article");
       const button = document.createElement("button");
       const image = document.createElement("img");
-      const meta = document.createElement("div");
-      const titleGroup = document.createElement("div");
-      const title = document.createElement("h2");
-      const detail = document.createElement("p");
-      const year = document.createElement("p");
 
       card.className = "carousel__card";
       card.dataset.index = String(index);
@@ -161,22 +153,7 @@ if (carousel) {
       image.className = "carousel__image";
       image.src = artwork.src;
       image.alt = artwork.alt;
-
-      meta.className = "carousel__meta";
-      titleGroup.className = "carousel__title-group";
-
-      title.className = "carousel__title";
-      title.textContent = artwork.title;
-
-      detail.className = "carousel__detail";
-      detail.textContent = artwork.detail;
-
-      year.className = "carousel__year";
-      year.textContent = artwork.year;
-
-      titleGroup.append(title, detail);
-      meta.append(titleGroup, year);
-      button.append(image, meta);
+      button.append(image);
       card.append(button);
       track.append(card);
       return card;
@@ -186,12 +163,6 @@ if (carousel) {
   }
 
   const cards = buildCards();
-
-  function updateCounter() {
-    const current = String(activeIndex + 1).padStart(2, "0");
-    const total = String(artworks.length).padStart(2, "0");
-    counter.textContent = `${current} / ${total}`;
-  }
 
   function render() {
     const compact = window.innerWidth <= 900;
@@ -220,8 +191,6 @@ if (carousel) {
         button.removeAttribute("aria-current");
       }
     });
-
-    updateCounter();
   }
 
   function goTo(index) {
@@ -231,10 +200,6 @@ if (carousel) {
 
   function next() {
     goTo(activeIndex + 1);
-  }
-
-  function previous() {
-    goTo(activeIndex - 1);
   }
 
   function stopAutoplay() {
@@ -255,16 +220,6 @@ if (carousel) {
       next();
     }, intervalMs);
   }
-
-  previousButton.addEventListener("click", () => {
-    previous();
-    startAutoplay();
-  });
-
-  nextButton.addEventListener("click", () => {
-    next();
-    startAutoplay();
-  });
 
   cards.forEach((card, index) => {
     const button = card.querySelector(".carousel__card-button");
